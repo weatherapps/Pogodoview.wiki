@@ -1,2 +1,8 @@
 Welcome to the Pogodoview wiki!
 Informacje o aplikacji: https://github.com/weatherapps/Pogodoview/blob/master/README.md
+
+Podział obowiązków:
+Damian Cichocki: połączenie z bazą danych i odebranie informacji
+Bartłomiej Cempa: widget na pulpit
+Daniel Gdański: menu oraz wygląd (material design)
+Piotr Rogowski: google maps + GPS, odebranie lokalizacji 
