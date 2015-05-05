@@ -1,5 +1,31 @@
-Welcome to the Pogodoview wiki!
+<h1>Pogodoview!</h1>
+
+Aplikacja oparta będzie na bibliotece weatherlib, która to jest zbudowany z trzech różnych warstw: <br>
+
+<b>Modelu danych</b><br>
+<b>Dostawców pogody</b><br>
+<b>Klientów Pogody</b><br>
+
+<img src="http://2.bp.blogspot.com/-GeU3Lg01AFM/U3tliAP3wFI/AAAAAAAAAd4/U_s5BEsiXlU/s1600/icon.png" 
+alt=" Icon" style="width:20px; height:20px"></img>
+Niezależnie który dostawca z pośród trzech zostanie wybrany dane będą zawsze wyświetlone w odpowiednim formacie
+Obsługiwani są trzy dostawcy pogody:
+
+
+<b>1. Openweathermap</b><br>
+<b>2. Yahoo! Weather</b><br>
+<b>3. WeatherUnderground</b><br>
+
+
+
+
+
+
 Informacje o aplikacji: https://github.com/weatherapps/Pogodoview/blob/master/README.md
+
+
+
+
 
 Podział obowiązków:
 Damian Cichocki: połączenie z bazą danych i odebranie informacji
