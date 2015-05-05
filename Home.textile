@@ -27,7 +27,7 @@ WeatherForecast trzyma dane o pogodzie na przyszłe dni.<br>
 Więcej informacji: "WeatherLib":http://survivingwithandroid.github.io/WeatherLib/
 
 
-Informacje o aplikacji: https://github.com/weatherapps/Pogodoview/blob/master/README.md
+Informacje o aplikacji: "README":https://github.com/weatherapps/Pogodoview/blob/master/README.md
 
 
 
