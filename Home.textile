@@ -1,24 +1,29 @@
-<h1>Pogodoview!</h1>
-
-Aplikacja oparta będzie na bibliotece weatherlib, która to jest zbudowany z trzech różnych warstw: <br>
+<b><h1>Pogodoview!</h1></b>
+<h2>Struktura Weatherlib</h2>
+<img src=http://2.bp.blogspot.com/-GeU3Lg01AFM/U3tliAP3wFI/AAAAAAAAAd4/U_s5BEsiXlU/s1600/icon.png 
+alt=" Icon" width=120 height=120 align="right">
+Aplikacja oparta będzie na bibliotece Weatherlib, która to jest zbudowany z trzech różnych warstw: <br>
 
 <b>Modelu danych</b><br>
 <b>Dostawców pogody</b><br>
 <b>Klientów Pogody</b><br>
 
-<img src="http://2.bp.blogspot.com/-GeU3Lg01AFM/U3tliAP3wFI/AAAAAAAAAd4/U_s5BEsiXlU/s1600/icon.png" 
-alt=" Icon" style="width:20px; height:20px"></img>
+
 Niezależnie który dostawca z pośród trzech zostanie wybrany dane będą zawsze wyświetlone w odpowiednim formacie
 Obsługiwani są trzy dostawcy pogody:
 
 
 <b>1. Openweathermap</b><br>
 <b>2. Yahoo! Weather</b><br>
-<b>3. WeatherUnderground</b><br>
+<b>3. WeatherUnderground</b></br>
 
+<h2>Model class</h2>
+<img src=http://imageshack.com/a/img913/7855/eXZuBF.png alt="obraz" width="487" height="367"><br>
+CurrentWeather class trzyma dane o aktualnej pogodzie<br>
+WeatherHourForecast trzyma dane o pogodzie w ciągu godziny <br>
+WeatherForecast trzyma dane o pogodzie na przyszłe dni.<br>
 
-
-
+Więcej informacji: [Weatherlib](http://survivingwithandroid.github.io/WeatherLib/)
 
 
 Informacje o aplikacji: https://github.com/weatherapps/Pogodoview/blob/master/README.md
@@ -27,8 +32,8 @@ Informacje o aplikacji: https://github.com/weatherapps/Pogodoview/blob/master/RE
 
 
 
-Podział obowiązków:
-Damian Cichocki: połączenie z bazą danych i odebranie informacji
-Bartłomiej Cempa: widget na pulpit
-Daniel Gdański: menu oraz wygląd (material design)
-Piotr Rogowski: google maps + GPS, odebranie lokalizacji 
+<b>Podział obowiązków:</b><br>
+Damian Cichocki: połączenie z bazą danych i odebranie informacji<br>
+Bartłomiej Cempa: widget na pulpit<br>
+Daniel Gdański: menu oraz wygląd (material design)<br>
+Piotr Rogowski: google maps + GPS, odebranie lokalizacji <br>
