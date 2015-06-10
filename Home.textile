@@ -37,4 +37,4 @@ Informacje o aplikacji: "README":https://github.com/weatherapps/Pogodoview/blob/
 Damian Cichocki: połączenie z bazą danych i odebranie informacji<br>
 Bartłomiej Cempa: widget na pulpit<br>
 Daniel Gdański: menu oraz wygląd (material design)<br>
-Piotr Rogowski: google maps + GPS, odebranie lokalizacji <br>a
+Piotr Rogowski: google maps + GPS, odebranie lokalizacji <br>
